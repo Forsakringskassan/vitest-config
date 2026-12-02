@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## 5.2.0 (2026-12-02)
+
+### Features
+
+* **deps:** support @fkui/logic v7 8415571
+
 ## 5.1.0 (2026-11-08)
 
 ### Features
