@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## 4.1.0 (2026-12-02)
+
+### Features
+
+* **deps:** support @fkui/logic v7 d3fb711
+
 ## 4.0.2 (2026-09-20)
 
 ### Bug Fixes
