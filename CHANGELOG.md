@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## 5.2.1 (2026-12-17)
+
+### Bug Fixes
+
+* **deps:** update dependency jsdom to ^31.3.0 3ef4bba
+
 ## 5.2.0 (2026-12-02)
 
 ### Features
