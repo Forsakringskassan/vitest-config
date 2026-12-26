@@ -49,7 +49,7 @@
   },
   "devDependencies": {
     "@forsakringskassan/commitlint-config": "4.2.8",
-    "@forsakringskassan/eslint-config": "15.15.3",
+    "@forsakringskassan/eslint-config": "15.15.6",
     "@forsakringskassan/prettier-config": "3.7.20",
     "@html-validate/release-scripts": "7.9.0",
     "@tsconfig/node22": "22.0.8",
